@@ -78,3 +78,41 @@ Application and Domain Layers
 PostgreSQL · Redis · MinIO
         |
 SignalR Real-Time Communication
+```
+
+## Interface Preview
+
+Interface screenshots and product demonstrations will be added as development milestones are completed.
+
+## Development Status
+
+ProjectSohbet is under active development.
+
+Current work includes:
+
+- Room and presence experience
+- Guest and member identity flows
+- Messaging interface improvements
+- Responsive user experience
+- Operational and security hardening
+
+## Source Code
+
+The production source code is private.
+
+This repository intentionally does not include:
+
+- Application source code
+- Environment configuration
+- Secrets or credentials
+- Database migrations
+- Internal infrastructure configuration
+- Security-sensitive implementation details
+
+## Author
+
+**Yasin Göktepe**
+
+Full-stack developer focused on C#, .NET, Angular, PostgreSQL and real-time web applications.
+
+[LinkedIn](https://www.linkedin.com/in/yasingoktepe/)
