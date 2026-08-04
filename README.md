@@ -66,6 +66,8 @@ ProjectSohbet provides a modern social chat experience where users can:
 
 ## Architecture Overview
 
+For a higher-level technical overview, see the [ProjectSohbet Architecture](docs/architecture.md) document.
+
 ProjectSohbet is organized around independently testable backend, frontend and infrastructure layers.
 
 ```text
@@ -78,7 +80,6 @@ Application and Domain Layers
 PostgreSQL · Redis · MinIO
         |
 SignalR Real-Time Communication
-```
 
 ## Interface Preview
 
