@@ -80,6 +80,14 @@ Application and Domain Layers
 PostgreSQL · Redis · MinIO
         |
 SignalR Real-Time Communication
+```
+
+## Documentation
+
+- [Architecture Overview](docs/architecture.md)
+- [Product Roadmap](docs/roadmap.md)
+- [Product Principles](docs/product-principles.md)
+- [Project Changelog](CHANGELOG.md)
 
 ## Interface Preview
 
