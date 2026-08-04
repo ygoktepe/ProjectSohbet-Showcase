@@ -6,6 +6,25 @@ Technical implementation details, source code, infrastructure secrets and securi
 
 ## August 2026
 
+### Sprint 13 — Room and Guest Experience
+
+- Completed the guest nickname lifecycle with sequential alias handling
+- Added protected Member nickname behavior
+- Improved guest return and session continuity rules
+- Added backend-enforced room message visibility boundaries
+- Prevented newly joined users from seeing messages sent before their membership began
+- Added automatic entry into the configured default room
+- Improved room switching, joining and departure flows
+- Added Enter-to-send and Shift+Enter multi-line behavior
+- Introduced a 200-character message limit across frontend and backend
+- Improved real-time room presence synchronization
+- Refined participant, social, notification and profile panels
+- Improved desktop and mobile typography density
+- Added device and gender icons to participant rows
+- Removed redundant participant action menus
+- Improved responsive behavior for desktop and Pixel 7 layouts
+- Expanded backend integration and frontend component coverage
+
 ### Guest Identity Experience
 
 - Introduced a streamlined guest entry flow based on nickname selection
